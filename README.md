@@ -1,4 +1,4 @@
-# iGaming CRM Portfolio - Pavel Koltsov
+# iGaming CRM Portfolio
 
 *Русская версия: [README.ru.md](README.ru.md)*
 
